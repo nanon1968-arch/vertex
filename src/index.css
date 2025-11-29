@@ -1,0 +1,51 @@
+/* src/index.css */
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo y fuente global */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0A1A2F; /* azul marino */
+  color: white;
+  min-height: 100vh;
+}
+
+/* Botones globales */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+/* Inputs y textarea globales */
+input, textarea {
+  border-radius: 8px;
+  border: none;
+  padding: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Scrollbar personalizado opcional */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A1A2F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #112A45;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1A2A4F;
+}
